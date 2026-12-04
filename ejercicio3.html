@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio3</title>
+</head>
+<body>
+    <ul>
+
+    </ul>
+
+    <script>
+        let lista = document.querySelector("ul")
+
+        for(let i = 1; i <= 3; i++){
+            
+            let elemento = document.createElement("li"); //Creamos los li
+            elemento.textContent = "Elemento" + i; //Texto de los li
+            lista.appendChild(elemento); //Añade los li al ul
+        }
+
+    </script>
+</body>
+</html>

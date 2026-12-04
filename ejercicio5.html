@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio5</title>
+</head>
+<body>
+    <div>
+        <button>Haz click</button>
+    </div>
+
+    <script>
+        let contenedor = document.querySelector("div")
+        let boton = document.querySelector("button")
+
+        boton.addEventListener("click", function(){ //Creo la funcion para que al hacer click en el boton haga lo que le ponga dentro
+            boton.textContent = "Boton clickado"
+        })
+    </script>
+</body>
+</html>
